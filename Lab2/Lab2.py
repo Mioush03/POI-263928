@@ -162,7 +162,7 @@ def extract_planes_iterative(
 
 def main() -> None:
     # Ścieżka do pliku z chmurą punktów ze zbioru S3DIS
-    input_file = Path("conferenceRoom_1.txt")
+    input_file = Path("Lab2/conferenceRoom_1.txt")
 
     # Sprawdzamy, czy plik istnieje, zanim spróbujemy go otworzyć
     if not input_file.exists():
@@ -181,7 +181,7 @@ def main() -> None:
         num_iterations=6,
         thresh=0.03,
         max_iterations_ransac=1000,
-        output_dir="extracted_planes",
+        output_dir="Lab2/extracted_planes",
     )
 
 
