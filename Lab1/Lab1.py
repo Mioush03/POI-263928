@@ -66,11 +66,9 @@ def main() -> None:
     save_xyz("powierzchnia_pionowa.xyz", plane_v)
     save_xyz("cylinder.xyz", cylinder)
 
-    # Opcjonalnie: wspólny plik do szybkiego podglądu całej sceny naraz
+    # Wspólny plik do szybkiego podglądu całej sceny naraz
     all_points = np.vstack((plane_h, plane_v, cylinder))
     save_xyz("wszystkie_chmury.xyz", all_points)
-
-    print("Wygenerowano pliki .xyz pomyślnie.")
 
 
 if __name__ == "__main__":
