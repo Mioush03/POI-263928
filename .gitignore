@@ -1,4 +1,5 @@
 MaterialyVideo/
-Laboratorium1.pdf
-Laboratorium2.pdf
-Laboratorium2_v2.pdf
+*.pdf
+raw_textures/
+patches_128/
+texture_features.csv
